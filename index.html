@@ -1,1 +1,30 @@
-<!doctype html><meta charset=utf-8><meta name=robots content=noindex><title>Fisgário</title><p>Fisgário em construção.
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Fisgário</title>
+    <meta name="description" content="O caderno de fisgadas da turma. Funciona sem sinal." />
+    <meta name="theme-color" content="#1f5f63" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="Fisgário" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <meta name="format-detection" content="telephone=no" />
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <link rel="icon" type="image/png" href="./icones/icone-192.png" />
+    <link rel="apple-touch-icon" href="./icones/apple-touch-180.png" />
+    <script>
+      try {
+        var t = localStorage.getItem('fisgario.tema');
+        if (t === 'claro' || t === 'escuro') document.documentElement.dataset.tema = t;
+      } catch (e) {}
+    </script>
+    <script type="module" crossorigin src="./assets/index-B3Z4XH8v.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-B8fLxD4n.css">
+  </head>
+  <body>
+    <div id="raiz"><p style="padding:40vh 24px 0;text-align:center;font:600 18px system-ui">Abrindo o caderno…</p></div>
+    <noscript>O Fisgário precisa de JavaScript para funcionar.</noscript>
+  </body>
+</html>
